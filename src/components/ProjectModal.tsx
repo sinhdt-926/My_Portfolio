@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { X } from 'lucide-react';
+import { ExternalLink, X } from 'lucide-react';
 import type { ProjectItem } from '../data/portfolio';
 import { ScrapbookImage } from './ScrapbookImage';
 import { RichText } from './RichText';
@@ -128,6 +128,34 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               </li>
             ))}
           </ul>
+
+          {(project.repoUrl || project.demoUrl) && (
+            <div className="n-actions">
+              {project.repoUrl && (
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="x-btn x-btn-red"
+                >
+                  <TechLogo name="GitHub" size={17} invert />
+                  <span>Xem mã nguồn trên GitHub</span>
+                  <ExternalLink size={15} />
+                </a>
+              )}
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="x-btn"
+                >
+                  <ExternalLink size={16} />
+                  <span>Chơi thử / Demo</span>
+                </a>
+              )}
+            </div>
+          )}
         </div>
       </div>
     </div>

@@ -129,6 +129,7 @@ export const PORTFOLIO_DATA = {
         'Triển khai các thành phần **UI tương tác**, **hiệu ứng hình ảnh (VFX)** và **shader** giúp tăng phản hồi gameplay và độ hoàn thiện thị giác.',
         'Thiết kế và lập trình **minigame** cùng các **vật thể tương tác** trong thế giới game.',
       ],
+      repoUrl: 'https://github.com/thichcodedao2006/The-Witch-Fade',
     },
     {
       id: 'meoow',
@@ -150,6 +151,7 @@ export const PORTFOLIO_DATA = {
         'Tạo các thành phần màn chơi tương tác gồm **thùng phá hủy & tự hồi sinh**, **công tắc tường kích hoạt bởi kẻ địch**, **cửa sập hẹn giờ**, **checkpoint** và **chuyển camera theo phòng**.',
         'Thiết kế môi trường bằng **tilemap**, liên tục tinh chỉnh **nhịp độ màn chơi (level pacing)** và **phản hồi hình ảnh** để hoàn thiện bản chơi thử mạch lạc.',
       ],
+      repoUrl: 'https://github.com/sinhdt-926/Meoow',
     },
   ] as ProjectItem[],
 
