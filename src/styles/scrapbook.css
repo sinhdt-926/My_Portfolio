@@ -1129,6 +1129,7 @@ strong {
   box-shadow: var(--shadow-paper);
   display: flex;
   flex-direction: column;
+  cursor: pointer;
   transition: transform 0.24s ease, box-shadow 0.24s ease;
 }
 

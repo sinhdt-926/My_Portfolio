@@ -53,7 +53,11 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
         {activeTab === 'projects' && (
           <div className="x-cards x-tab-panel" role="tabpanel">
             {PORTFOLIO_DATA.projects.map((project, idx) => (
-              <article key={project.id} className="x-card">
+              <article
+                key={project.id}
+                className="x-card"
+                onClick={() => onSelectProject(project)}
+              >
                 <div
                   className="x-tape"
                   style={
@@ -100,7 +104,10 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
                   <button
                     type="button"
                     className="x-btn x-btn-sm x-card-detail-btn"
-                    onClick={() => onSelectProject(project)}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelectProject(project);
+                    }}
                   >
                     Chi tiết <ArrowRight size={15} />
                   </button>
