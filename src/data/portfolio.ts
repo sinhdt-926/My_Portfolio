@@ -94,12 +94,6 @@ export const PORTFOLIO_DATA = {
     ],
     stats: [
       {
-        value: '8.12/10',
-        label: 'GPA tại UIT',
-        sublabel: 'Kỹ thuật Phần mềm (2024 – 2028)',
-        variant: 'yellow',
-      },
-      {
         value: '2',
         label: 'Dự án Game',
         sublabel: 'Godot 4, GDScript & gameplay tương tác',

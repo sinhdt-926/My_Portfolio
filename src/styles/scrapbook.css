@@ -1024,6 +1024,10 @@ strong {
   margin: 28px 0 30px;
 }
 
+.x-stats-row:has(> :only-child) {
+  grid-template-columns: minmax(0, 320px);
+}
+
 .x-stat-note {
   position: relative;
   padding: 22px 20px 18px;
